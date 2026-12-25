@@ -106,7 +106,7 @@ Designing a structured clinic-management system with patient records, treatment 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nmys9&show_icons=true&hide_border=true&bg_color=1B0D17&title_color=F2B8CC&icon_color=F2B8CC&text_color=E8DCE2&rank_icon=github" alt="Noor's GitHub stats"/>
+<img src="./profile/stats.svg" height="165" alt="Noor's GitHub Stats"/>
 
 <img height="165" src="https://streak-stats.demolab.com?user=nmys9&hide_border=true&background=1B0D17&ring=F2B8CC&fire=F2B8CC&currStreakLabel=F2B8CC&sideLabels=E8DCE2&dates=BDAAB4&currStreakNum=E8DCE2&sideNums=E8DCE2" alt="Noor's GitHub streak"/>
 

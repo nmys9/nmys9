@@ -1,0 +1,12 @@
+NOOR // ROOT ACCESS — GitHub Profile README
+
+1. Create a PUBLIC repository named exactly: nmys9
+2. Place README.md in the repository root.
+3. Upload the entire assets/ folder beside README.md.
+4. Commit and push. GitHub will render the README at https://github.com/nmys9.
+
+Important:
+- Replace the email placeholder in README.md before publishing.
+- The animated banner is local (assets/noor-terminal.gif), so it will work after both files are uploaded.
+- GitHub controls the page background. This design uses a self-contained dark animated banner and dark terminal panels to create the cinematic look.
+- GitHub README does not execute custom JavaScript/CSS. The visual animation is provided by the GIF.
